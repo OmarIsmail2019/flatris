@@ -38,10 +38,11 @@ steps:
     npm --version
   displayName: 'Check Node and npm'
 
-- script: |
-    npm ci
-  displayName: 'Install Dependencies'
+# - script: |
+#     npm ci
+#   displayName: 'Install Dependencies'
 
 - script: |
+    npm install
     npm run build
   displayName: 'Build Project'
